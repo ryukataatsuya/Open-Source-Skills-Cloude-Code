@@ -85,9 +85,14 @@ Gunakan Node.js untuk validasi JavaScript. Script akan melewatkan pemeriksaan No
 
 ## Kontribusi Claude
 
-Repository dapat memanggil Claude Code melalui komentar issue, pull request, atau review dengan menulis `@claude` diikuti permintaan kontribusi.
+GitHub App resmi Claude dapat memanggil Claude Code tanpa menyimpan `ANTHROPIC_API_KEY` di repository.
 
-Tambahkan secret GitHub bernama `ANTHROPIC_API_KEY` pada **Settings → Secrets and variables → Actions** sebelum workflow digunakan.
+1. Instal **[Claude GitHub App](https://github.com/apps/claude)**.
+2. Berikan akses hanya untuk repository `ryukataatsuya/Open-Source-Skills-Cloude-Code`.
+3. Buat issue atau pull request.
+4. Panggil `@claude` di komentar dengan instruksi kontribusi.
+
+Repository tidak membagikan API key atau secret apa pun untuk integrasi ini. Penggunaan tetap tunduk pada ketentuan layanan Claude GitHub App.
 
 ## Fitur tambahan yang disarankan
 

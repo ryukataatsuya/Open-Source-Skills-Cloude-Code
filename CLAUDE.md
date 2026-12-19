@@ -14,6 +14,11 @@ Open-Source-Skills-Cloude-Code adalah project statis untuk skill animasi 2D dan 
 - Do not commit secrets or API keys.
 - Update README.md when public usage or setup changes.
 
+## Claude GitHub App
+
+Claude integration does not require an `ANTHROPIC_API_KEY` in this repository.
+Install the official Claude GitHub App and grant access to this repository.
+
 ## Validation
 
 Run:
