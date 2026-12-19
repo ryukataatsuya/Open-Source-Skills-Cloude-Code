@@ -83,6 +83,12 @@ Gunakan Node.js untuk validasi JavaScript. Script akan melewatkan pemeriksaan No
 - Animasi menghormati reduced-motion.
 - Tidak ada asset eksternal pada template bawaan.
 
+## Kontribusi Claude
+
+Repository dapat memanggil Claude Code melalui komentar issue, pull request, atau review dengan menulis `@claude` diikuti permintaan kontribusi.
+
+Tambahkan secret GitHub bernama `ANTHROPIC_API_KEY` pada **Settings → Secrets and variables → Actions** sebelum workflow digunakan.
+
 ## Fitur tambahan yang disarankan
 
 Setelah membuat project animasi, pertimbangkan:
