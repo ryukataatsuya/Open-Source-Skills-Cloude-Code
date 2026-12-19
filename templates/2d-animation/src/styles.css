@@ -1,0 +1,124 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090a0f;
+  color: #f7f7f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 72% 48%, rgba(123, 92, 255, 0.12), transparent 24rem),
+    linear-gradient(145deg, #090a0f 0%, #10121a 100%);
+}
+
+#scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+.panel {
+  position: relative;
+  z-index: 1;
+  width: min(29rem, calc(100% - 3rem));
+  margin-left: clamp(1.5rem, 8vw, 8rem);
+  padding-top: clamp(5rem, 16vh, 10rem);
+  pointer-events: none;
+}
+
+.eyebrow {
+  margin: 0 0 1.25rem;
+  color: #a6a8b4;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(4.25rem, 10vw, 8.75rem);
+  font-weight: 760;
+  letter-spacing: -0.075em;
+  line-height: 0.78;
+}
+
+h1 span {
+  color: #7b5cff;
+}
+
+.description {
+  max-width: 24rem;
+  margin: 2rem 0 1.5rem;
+  color: #bbbcca;
+  font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+  line-height: 1.7;
+}
+
+.controls {
+  display: flex;
+  gap: 0.65rem;
+  pointer-events: auto;
+}
+
+button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  padding: 0.75rem 1.15rem;
+  background: rgba(16, 18, 26, 0.78);
+  color: #f7f7f2;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+button:first-child {
+  background: #f3f2ea;
+  color: #111219;
+}
+
+button:hover {
+  border-color: rgba(255, 255, 255, 0.32);
+  transform: translateY(-2px);
+}
+
+button:focus-visible {
+  outline: 3px solid #7b5cff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .panel {
+    width: calc(100% - 3rem);
+    margin-left: 1.5rem;
+    padding-top: 5rem;
+  }
+
+  h1 {
+    font-size: clamp(3.8rem, 20vw, 6rem);
+  }
+
+  .description {
+    max-width: 18rem;
+  }
+}

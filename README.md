@@ -1,0 +1,83 @@
+# Open-Skill-Cloude-code
+
+Skill paket untuk membangun animasi web 2D dan 3D secara profesional. Project ini memberi panduan implementasi, template tanpa dependency, dan checklist kualitas yang dapat digunakan bersama AI coding agent atau developer.
+
+## Isi project
+
+```text
+.
+├── SKILL.md
+├── README.md
+├── SECURITY.md
+├── LICENSE.md
+├── templates/
+│   ├── 2d-animation/
+│   └── 3d-animation/
+└── scripts/
+    └── validate-project.sh
+```
+
+## Template 2D
+
+Template Canvas 2D menyertakan:
+
+- Particle orbit yang adaptif.
+- Pointer interaction.
+- DPR dan viewport resize yang aman.
+- Reduced-motion mode.
+- Pause saat tab tidak terlihat.
+- Struktur HTML, CSS, dan JS terpisah.
+
+Jalankan melalui static server:
+
+```bash
+cd templates/2d-animation
+python3 -m http.server 4173
+```
+
+Buka `http://localhost:4173`.
+
+## Template 3D
+
+Template 3D menggunakan CSS 3D tanpa library eksternal. Scene memiliki rotasi pointer, kontrol keyboard, tombol reset, dan reduced-motion mode.
+
+Jalankan melalui static server:
+
+```bash
+cd templates/3d-animation
+python3 -m http.server 4174
+```
+
+Buka `http://localhost:4174`.
+
+## Instalasi skill
+
+Salin folder ini ke direktori skill yang digunakan agent Anda, atau ekstrak ZIP lalu pilih folder `Open-Skill-Cloude-code`.
+
+## Validasi
+
+Script berikut memeriksa file wajib dan sintaks JavaScript dasar:
+
+```bash
+./scripts/validate-project.sh
+```
+
+Gunakan Node.js untuk validasi JavaScript. Script akan melewatkan pemeriksaan Node jika Node tidak tersedia.
+
+## Standar desain
+
+- Ringan dan tanpa dependency saat memungkinkan.
+- Pemisahan file yang jelas.
+- Mobile-first dan keyboard accessible.
+- Animasi menghormati reduced-motion.
+- Tidak ada asset eksternal pada template bawaan.
+
+## Fitur tambahan yang disarankan
+
+Setelah membuat project animasi, pertimbangkan:
+
+- Timeline dengan play, pause, dan seek.
+- Preset scene.
+- Export frame atau video.
+- Kontrol particle, lighting, atau kamera.
+- Panel performance dan quality selector.

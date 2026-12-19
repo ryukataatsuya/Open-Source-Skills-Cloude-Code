@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0f">
+    <title>Orbit 2D</title>
+    <link rel="stylesheet" href="./src/styles.css">
+  </head>
+  <body>
+    <main class="stage">
+      <canvas id="scene" aria-label="Animasi orbit partikel interaktif"></canvas>
+
+      <section class="panel" aria-labelledby="title">
+        <p class="eyebrow">2D / CANVAS</p>
+        <h1 id="title">Orbit<br><span>Field</span></h1>
+        <p class="description">Gerakkan penunjuk untuk mengubah pusat gravitasi visual.</p>
+        <div class="controls">
+          <button id="pauseButton" type="button" aria-pressed="false">
+            Jeda
+          </button>
+          <button id="resetButton" type="button">
+            Reset
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./src/animation.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0c10">
+    <title>Prism 3D</title>
+    <link rel="stylesheet" href="./src/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Prism 3D beranda">PRISM<span>/3D</span></a>
+        <button id="pauseButton" type="button" aria-pressed="false">Jeda</button>
+      </header>
+
+      <section class="hero" aria-labelledby="title">
+        <div class="copy">
+          <p class="eyebrow">DIMENSI / 03</p>
+          <h1 id="title">Ruang<br><span>yang bergerak.</span></h1>
+          <p>Gerakkan penunjuk atau gunakan tombol panah untuk mengubah sudut pandang.</p>
+        </div>
+
+        <div class="scene" id="scene" aria-label="Objek 3D interaktif">
+          <div class="floor"></div>
+          <div class="prism" id="prism">
+            <div class="face face-front"></div>
+            <div class="face face-back"></div>
+            <div class="face face-right"></div>
+            <div class="face face-left"></div>
+            <div class="face face-top"></div>
+            <div class="face face-bottom"></div>
+            <div class="core"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>CSS 3D</span>
+        <button id="resetButton" type="button">Atur ulang</button>
+      </footer>
+    </main>
+
+    <script src="./src/scene.js" defer></script>
+  </body>
+</html>
