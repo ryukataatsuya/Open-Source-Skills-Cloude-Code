@@ -1,6 +1,11 @@
-# Open-Skill-Cloude-code
+# Open-Source-Skills-Cloude-Code
 
-Skill paket untuk membangun animasi web 2D dan 3D secara profesional. Project ini memberi panduan implementasi, template tanpa dependency, dan checklist kualitas yang dapat digunakan bersama AI coding agent atau developer.
+Skill animasi web 2D dan 3D bernama **Open-Skill-Cloude-code**.
+
+Bangun animasi web yang modern, ringan, dan responsif dengan panduan implementasi, template tanpa dependency, dan checklist kualitas untuk AI coding agent maupun developer.
+
+**Demo langsung:** [ryukataatsuya.github.io/Open-Source-Skills-Cloude-Code](https://ryukataatsuya.github.io/Open-Source-Skills-Cloude-Code/)
+**Download:** [Open-Skill-Cloude-code.zip](./Open-Skill-Cloude-code.zip)
 
 ## Isi project
 
@@ -16,6 +21,12 @@ Skill paket untuk membangun animasi web 2D dan 3D secara profesional. Project in
 └── scripts/
     └── validate-project.sh
 ```
+
+## Mulai
+
+- [Lihat animasi 2D](./templates/2d-animation/)
+- [Lihat animasi 3D](./templates/3d-animation/)
+- [Baca panduan skill](./SKILL.md)
 
 ## Template 2D
 
